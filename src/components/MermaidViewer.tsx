@@ -12,6 +12,7 @@ export const MermaidViewer = ({ chart }: MermaidViewerProps) => {
     mermaid.initialize({
       startOnLoad: true,
       theme: 'dark',
+      securityLevel: 'loose', // Enable click interactions
       themeVariables: {
         primaryColor: '#38bdf8',
         primaryTextColor: '#f0f9ff',
